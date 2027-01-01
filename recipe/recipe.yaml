@@ -1,8 +1,8 @@
 schema_version: 1
 
 context:
-  version: "0.42.0"
-  build_number: 2
+  version: "0.43.0"
+  build_number: 0
 
 package:
   name: ducc0
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/ducc0/ducc0-${{ version }}.tar.gz
-  sha256: 4e11c59b53a43355b053aebb2a62ee16eebeed026575f7d216cf09d437ce52ef
+  sha256: a65e97ea6f2b8bed126a799c84969484b0b65457e9931d7c38608c717df2407d
 
 build:
   # Keep separate x86-64 microarchitecture builds instead of ducc0's optional
